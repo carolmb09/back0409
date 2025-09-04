@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Danmark - Det nordiske land</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e8f0f8;
+            margin: 0;
+            padding: 0 1rem;
+            color: #222;
+        }
+        header {
+            text-align: center;
+            padding: 2rem 0 1rem 0;
+            background-color: #9b0000;
+            color: white;
+            border-radius: 0 0 20px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        main {
+            max-width: 700px;
+            margin: 2rem auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin: 1rem 0;
+        }
+        h2 {
+            color: #9b0000;
+        }
+        button {
+            background-color: #cc0000;
+            color: white;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-top: 1rem;
+        }
+        button:hover {
+            background-color: #7a0000;
+        }
+        #curiosidades {
+            margin-top: 1rem;
+            background-color: #dff0ff;
+            padding: 1rem;
+            border-radius: 8px;
+            display: none;
+            font-style: italic;
+        }
+        #curiosidades ul li {
+            color: red;
+        }
+        footer {
+            text-align: center;
+            margin: 3rem 0 1rem 0;
+            color: #555;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Danmark</h1>
+        <p>Det charmerende nordiske land</p>
+    </header>
+    <main>
+        <section>
+            <h2>Om Danmark</h2>
+            <p>Danmark er et land i Nordeuropa, kendt for sine smukke landskaber, høje livskvalitet og rige vikingehistorie.</p>
+            <img id="bandeira" src="bandeira-dinamarca.webp" alt="Danmarks flag" />
+        </section>
+
+        <section>
+            <h2>Interessant fakta</h2>
+            <button id="mostrarCuriosidadesBtn">Vis interessant fakta</button>
+            <div id="curiosidades">
+                <ul>
+                    <li>Danmark er et af de lykkeligste lande i verden ifølge World Happiness Report.</li>
+                    <li>København, hovedstaden, har en berømt statue af Den Lille Havfrue inspireret af H.C. Andersens eventyr.</li>
+                    <li>Landet er verdensførende inden for vedvarende energi, især vindenergi.</li>
+                    <li>Københavns cykelsystem er et af de mest avancerede i verden.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 Website om Danmark - Oprettet af dig
+    </footer>
+
+    <script>
+        const btnCuriosidades = document.getElementById('mostrarCuriosidadesBtn');
+        const curiosidadesDiv = document.getElementById('curiosidades');
+
+        btnCuriosidades.addEventListener('click', () => {
+            if(curiosidadesDiv.style.display === 'none' || curiosidadesDiv.style.display === '') {
+                curiosidadesDiv.style.display = 'block';
+                btnCuriosidades.textContent = 'Skjul interessante fakta';
+            } else {
+                curiosidadesDiv.style.display = 'none';
+                btnCuriosidades.textContent = 'Vis interessante fakta';
+            }
+        });
+    </script>
+</body>
+</html>
